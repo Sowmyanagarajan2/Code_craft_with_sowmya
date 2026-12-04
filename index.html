@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 🔒 Security: only allow this site's own files (no external scripts/styles/frames/forms). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="color-scheme" content="light dark" />
+  <!-- ✏️ EDIT HERE: browser tab title and tab icon -->
+  <title>Sowmya's Interview Hub | Resume, CV & Portfolio for Developers and GenAI Engineers</title>
+  <link rel="icon" href="logo.png" />
+  <meta name="description" content="A practical session guide to building a resume, CV, portfolio, GitHub and LinkedIn presence as an aspiring developer or GenAI engineer." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <!-- ✏️ EDIT HERE: your logo + name (top-left of the navbar) -->
+    <a href="#top" class="brand">
+      <!-- Put your logo file (logo.png / logo.svg) in the same folder. If missing, it hides automatically. -->
+      <img src="logo.png" alt="Sowmya's Interview Hub logo" class="logo" />
+      <span class="brand-text">Sowmya's <span>Interview Hub</span></span>
+    </a>
+    <nav id="menu">
+      <a href="#docs">Resume vs CV</a>
+      <a href="#resume">Resume</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#genai">GenAI Track</a>
+      <a href="#online">Online Presence</a>
+      <a href="#tool">Bullet Checker</a>
+      <a href="#plan">30-Day Plan</a>
+    </nav>
+    <button id="themeBtn" aria-label="Toggle theme">🌓</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <p class="tag">Learn · Prepare · Ace — for Aspiring Developers &amp; GenAI Engineers</p>
+          <h1>Stop listing skills.<br/><span class="grad">Start proving them.</span></h1>
+          <p class="lead">Recruiters and hiring managers skim fast. Your resume gets you the call, your portfolio gets you the interview, and your GitHub gets you the offer. This guide shows exactly what to build, write and publish.</p>
+          <div class="cta">
+            <a href="#plan" class="btn primary">Jump to the 30-day plan</a>
+            <a href="#resume" class="btn">Start with the resume</a>
+          </div>
+        </div>
+        <!-- ✏️ Big logo in the hero (same logo.png file) -->
+        <img src="logo.png" alt="Sowmya's Interview Hub: Learn, Prepare, Ace" class="hero-logo" />
+      </div>
+      <div class="stats">
+        <div><strong>1 page</strong><span>Resume for freshers</span></div>
+        <div><strong>3–5</strong><span>Strong projects, not 15 weak ones</span></div>
+        <div><strong>1 link</strong><span>Portfolio that ties it all together</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA -->
+  <section class="section alt">
+    <div class="container">
+      <h2>Session agenda</h2>
+      <ol class="agenda">
+        <li><b>The big picture</b> – Resume vs CV vs Portfolio</li>
+        <li><b>Resume teardown</b> – structure, ATS, impact bullets</li>
+        <li><b>Portfolio &amp; projects</b> – what to build, how to present</li>
+        <li><b>GenAI engineer track</b> – skills, projects, evals</li>
+        <li><b>Online presence</b> – GitHub, LinkedIn, deployed demos</li>
+        <li><b>Live exercise</b> – rewrite your bullets</li>
+        <li><b>30-day action plan</b> and Q&amp;A</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- RESUME VS CV VS PORTFOLIO -->
+  <section id="docs" class="section">
+    <div class="container">
+      <h2>Resume vs CV vs Portfolio</h2>
+      <p class="sub">Three different tools. Know when to use each.</p>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="t-resume">Resume</button>
+        <button class="tab" data-tab="t-cv">CV</button>
+        <button class="tab" data-tab="t-portfolio">Portfolio</button>
+      </div>
+      <div class="tabpanel active" id="t-resume">
+        <div class="card">
+          <h3>Resume — the 1-page sales pitch</h3>
+          <ul>
+            <li><b>Length:</b> 1 page (up to 2 with several years of experience).</li>
+            <li><b>Used for:</b> Industry jobs, internships, referrals, job portals.</li>
+            <li><b>Content:</b> Tailored to each role. Projects, skills, experience, education.</li>
+            <li><b>Goal:</b> Get a recruiter to say “let’s talk”.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tabpanel" id="t-cv">
+        <div class="card">
+          <h3>CV — the complete record</h3>
+          <ul>
+            <li><b>Length:</b> No fixed limit, multiple pages.</li>
+            <li><b>Used for:</b> Research roles, academia, fellowships, some regions outside the US.</li>
+            <li><b>Content:</b> Publications, research, awards, talks, teaching, full history.</li>
+            <li><b>Tip:</b> In India and the US, “CV” and “resume” are often used interchangeably in job ads. Check what the employer expects.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tabpanel" id="t-portfolio">
+        <div class="card">
+          <h3>Portfolio — the proof</h3>
+          <ul>
+            <li><b>Format:</b> A simple website (GitHub Pages works great) plus GitHub repos.</li>
+            <li><b>Used for:</b> Showing real work: live demos, code, write-ups.</li>
+            <li><b>Content:</b> 3–5 case studies. Problem, approach, stack, result, link.</li>
+            <li><b>Goal:</b> Let people verify your claims in under two minutes.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section alt">
+    <div class="container">
+      <h2>Resume: exactly what to do</h2>
+      <p class="sub">Tick items as you go. Progress is saved in your browser.</p>
+
+      <div class="progress-wrap">
+        <div class="progress"><div id="bar"></div></div>
+        <span id="pct">0%</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Structure (top to bottom)</h3>
+          <ul class="check">
+            <li><label><input type="checkbox" data-k="r1"> Name, email, phone, city, LinkedIn, GitHub, portfolio link</label></li>
+            <li><label><input type="checkbox" data-k="r2"> 2-line summary targeted at the role (optional for freshers)</label></li>
+            <li><label><input type="checkbox" data-k="r3"> Technical skills grouped by category</label></li>
+            <li><label><input type="checkbox" data-k="r4"> Projects (above education if you are a fresher)</label></li>
+            <li><label><input type="checkbox" data-k="r5"> Experience, internships, open source</label></li>
+            <li><label><input type="checkbox" data-k="r6"> Education, certifications, achievements</label></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Quality rules</h3>
+          <ul class="check">
+            <li><label><input type="checkbox" data-k="q1"> Single column, standard fonts, no photos, tables or icons-as-text</label></li>
+            <li><label><input type="checkbox" data-k="q2"> Exported as PDF with a clean name: <code>FirstName_LastName_Resume.pdf</code></label></li>
+            <li><label><input type="checkbox" data-k="q3"> Every project has a working link (repo or live demo)</label></li>
+            <li><label><input type="checkbox" data-k="q4"> Keywords from the job description appear naturally (ATS friendly)</label></li>
+            <li><label><input type="checkbox" data-k="q5"> No typos, consistent date format, consistent tense</label></li>
+            <li><label><input type="checkbox" data-k="q6"> A friend outside tech can tell what you do in 10 seconds</label></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card formula">
+        <h3>The bullet formula</h3>
+        <p class="big"><span class="chip a">Action verb</span> + <span class="chip b">what you built</span> + <span class="chip c">tech used</span> + <span class="chip d">measurable result</span></p>
+        <div class="compare">
+          <div class="bad"><b>❌ Weak</b><p>Worked on a chatbot using Python and some AI.</p></div>
+          <div class="good"><b>✅ Strong</b><p>Built a RAG-based support assistant using LangChain, FAISS and FastAPI, answering 200+ FAQ queries with 85% retrieval accuracy on a self-made test set.</p></div>
+        </div>
+        <p class="note">Never invent numbers. If you have no metric, use scale (users, documents, requests), speed, cost or test coverage, and be ready to explain every figure in an interview.</p>
+      </div>
+
+      <div class="card">
+        <h3>Skills section: sample layout</h3>
+        <pre><code>Languages:    Python, JavaScript/TypeScript, SQL
+AI / GenAI:   LLM APIs, RAG, embeddings, prompt engineering, LangChain/LlamaIndex, evaluation
+Backend:      FastAPI, REST APIs, Docker, Git
+Data / Stores: PostgreSQL, vector databases (FAISS, Chroma, pgvector)
+Cloud / Tools: AWS or GCP basics, GitHub Actions, Linux</code></pre>
+        <p class="note">List only what you can discuss in an interview. Put your strongest skills first.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2>Portfolio: what to build and show</h2>
+      <p class="sub">Depth beats volume. Three to five projects with proper write-ups.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. Core developer project</h3>
+          <p>Full-stack or backend app with auth, a database, tests and deployment. Proves engineering fundamentals.</p>
+        </div>
+        <div class="card">
+          <h3>2. Domain project</h3>
+          <p>Solve a real problem you know: college, a local business, a hobby. Real users or real data make it memorable.</p>
+        </div>
+        <div class="card">
+          <h3>3. Specialization project</h3>
+          <p>Your target area, such as GenAI, data or cloud. This is what recruiters for that role look for first.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Case-study template for every project</h3>
+        <ol class="steps">
+          <li><b>Problem:</b> who has it and why it matters</li>
+          <li><b>Solution:</b> one screenshot or short demo GIF</li>
+          <li><b>Architecture:</b> a simple diagram</li>
+          <li><b>Stack and decisions:</b> why these tools, trade-offs</li>
+          <li><b>Results:</b> numbers, lessons, what you would improve</li>
+          <li><b>Links:</b> live demo, repo, short write-up</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>Repo checklist</h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-k="p1"> README with one-line pitch, demo link, screenshots, setup steps</label></li>
+          <li><label><input type="checkbox" data-k="p2"> <code>.env.example</code>, and no secrets or API keys committed, ever</label></li>
+          <li><label><input type="checkbox" data-k="p3"> Meaningful commit history and clear folder structure</label></li>
+          <li><label><input type="checkbox" data-k="p4"> Tests or at least a sample run, and a license file</label></li>
+          <li><label><input type="checkbox" data-k="p5"> Live deployment (GitHub Pages, Vercel, Render, Hugging Face Spaces, etc.)</label></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GENAI -->
+  <section id="genai" class="section alt">
+    <div class="container">
+      <h2>The GenAI engineer track</h2>
+      <p class="sub">GenAI roles are mostly software engineering plus LLM application skills. Show you can ship reliable AI features.</p>
+
+      <h3 class="mt">Skills to build (click to expand)</h3>
+      <div class="accordion">
+        <details open>
+          <summary>1. Foundations</summary>
+          <p>Python (async, typing, packaging), APIs with FastAPI, Git, Docker, SQL, basic data structures and algorithms. Without these, AI projects look fragile.</p>
+        </details>
+        <details>
+          <summary>2. LLM application basics</summary>
+          <p>Calling LLM APIs, prompt design, structured outputs (JSON schemas), streaming, tool/function calling, handling context limits, cost and latency awareness.</p>
+        </details>
+        <details>
+          <summary>3. RAG (Retrieval-Augmented Generation)</summary>
+          <p>Chunking, embeddings, vector search, hybrid search, reranking, citations, and failure analysis when retrieval is wrong.</p>
+        </details>
+        <details>
+          <summary>4. Agents and workflows</summary>
+          <p>Tool use, multi-step workflows, state management, guardrails, human-in-the-loop, and knowing when a simple workflow beats an agent.</p>
+        </details>
+        <details>
+          <summary>5. Evaluation and observability</summary>
+          <p>Build a small test set, measure quality, compare prompts or models, log traces, track cost. This is the biggest differentiator for juniors.</p>
+        </details>
+        <details>
+          <summary>6. Fine-tuning and model basics (nice to have)</summary>
+          <p>When to fine-tune vs prompt vs RAG, parameter-efficient methods, working with open models via Hugging Face. Understand concepts even if you do not train big models.</p>
+        </details>
+        <details>
+          <summary>7. Deployment and safety</summary>
+          <p>Containerize, deploy an endpoint, add rate limits, input validation, prompt-injection awareness, and privacy-conscious data handling.</p>
+        </details>
+      </div>
+
+      <h3 class="mt">Portfolio project ideas</h3>
+      <div class="grid-3">
+        <div class="card"><span class="lvl l1">Beginner</span><h4>Document Q&amp;A with citations</h4><p>Upload PDFs, ask questions, show source passages. Add a small eval set.</p></div>
+        <div class="card"><span class="lvl l1">Beginner</span><h4>Structured data extractor</h4><p>Turn messy text (invoices, resumes) into validated JSON with schema checks.</p></div>
+        <div class="card"><span class="lvl l2">Intermediate</span><h4>Domain RAG assistant</h4><p>Hybrid search, reranking, and a dashboard comparing retrieval strategies.</p></div>
+        <div class="card"><span class="lvl l2">Intermediate</span><h4>Tool-using agent</h4><p>Agent that calls real APIs (calendar, SQL, web) with logs and failure handling.</p></div>
+        <div class="card"><span class="lvl l3">Advanced</span><h4>LLM evaluation harness</h4><p>Compare models and prompts on your own dataset, report quality, cost and latency.</p></div>
+        <div class="card"><span class="lvl l3">Advanced</span><h4>Production-style AI service</h4><p>Dockerized API, auth, caching, tracing, CI tests, and a live demo.</p></div>
+      </div>
+
+      <div class="card warn">
+        <h3>Avoid these common mistakes</h3>
+        <ul>
+          <li>A “ChatGPT wrapper” with no evaluation, no data work and no explanation of decisions.</li>
+          <li>Tutorial clones that look identical to hundreds of other portfolios.</li>
+          <li>Claiming skills (agents, fine-tuning) you cannot explain in an interview.</li>
+          <li>Hard-coded API keys in public repos.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONLINE PRESENCE -->
+  <section id="online" class="section">
+    <div class="container">
+      <h2>Online presence</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>GitHub</h3>
+          <ul class="check">
+            <li><label><input type="checkbox" data-k="g1"> Profile README (who you are, focus, top projects)</label></li>
+            <li><label><input type="checkbox" data-k="g2"> 4–6 pinned repos with polished READMEs</label></li>
+            <li><label><input type="checkbox" data-k="g3"> Professional photo and bio</label></li>
+            <li><label><input type="checkbox" data-k="g4"> Consistent activity, with small contributions welcome</label></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>LinkedIn</h3>
+          <ul class="check">
+            <li><label><input type="checkbox" data-k="l1"> Headline: role + skills, not just “Student”</label></li>
+            <li><label><input type="checkbox" data-k="l2"> About section with 3–4 lines on what you build</label></li>
+            <li><label><input type="checkbox" data-k="l3"> Projects added with links</label></li>
+            <li><label><input type="checkbox" data-k="l4"> Share what you build and learn</label></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Portfolio site</h3>
+          <ul class="check">
+            <li><label><input type="checkbox" data-k="w1"> Hosted at <code>username.github.io</code></label></li>
+            <li><label><input type="checkbox" data-k="w2"> Intro, projects, resume PDF, contact</label></li>
+            <li><label><input type="checkbox" data-k="w3"> Fast, mobile friendly, no broken links</label></li>
+            <li><label><input type="checkbox" data-k="w4"> Resume PDF downloadable in one click</label></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Sample LinkedIn headline</h3>
+        <p><code>Aspiring GenAI Engineer | Python · RAG · LLM Apps · FastAPI | Building and shipping AI projects</code></p>
+        <h3>Sample GitHub bio</h3>
+        <p><code>Building practical LLM apps. Python, RAG, evaluation. Open to internships and junior roles.</code></p>
+      </div>
+
+      <div class="card">
+        <h3>How to publish this very website</h3>
+        <ol class="steps">
+          <li>Create a GitHub repo named <code>your-username.github.io</code> (or any name for a project site).</li>
+          <li>Upload <code>index.html</code>, <code>style.css</code>, <code>script.js</code> to the repo root.</li>
+          <li>Go to <b>Settings → Pages</b>, choose the <code>main</code> branch and <code>/ (root)</code> folder, then save.</li>
+          <li>Wait a minute or two. Your site appears at <code>https://your-username.github.io</code>.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOL -->
+  <section id="tool" class="section alt">
+    <div class="container">
+      <h2>Live exercise: bullet checker</h2>
+      <p class="sub">Paste one resume bullet. The checker looks for a strong verb, numbers, technologies and weak phrases. It is a rule-based helper, not a replacement for your own judgment.</p>
+      <div class="card">
+        <textarea id="bulletInput" rows="3" placeholder="e.g. Built a RAG chatbot using LangChain and FAISS that answered 200+ FAQs with 85% accuracy"></textarea>
+        <button id="checkBtn" class="btn primary">Check my bullet</button>
+        <div id="result" class="result" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section id="plan" class="section">
+    <div class="container">
+      <h2>30-day action plan</h2>
+      <div class="timeline">
+        <div class="t-item"><div class="dot">W1</div><div class="t-body"><h3>Week 1: Foundation</h3><ul><li>Pick a target role (backend dev, GenAI engineer, etc.).</li><li>Collect 5 job descriptions and note repeated skills.</li><li>Draft a one-page resume with the formula above.</li><li>Clean up GitHub profile and set up the profile README.</li></ul></div></div>
+        <div class="t-item"><div class="dot">W2</div><div class="t-body"><h3>Week 2: Build</h3><ul><li>Start or upgrade one flagship project.</li><li>Write the README, add architecture diagram and screenshots.</li><li>Create a small evaluation set if it is an AI project.</li></ul></div></div>
+        <div class="t-item"><div class="dot">W3</div><div class="t-body"><h3>Week 3: Publish</h3><ul><li>Deploy the project with a live link.</li><li>Launch your portfolio site on GitHub Pages.</li><li>Update LinkedIn with projects and a clear headline.</li></ul></div></div>
+        <div class="t-item"><div class="dot">W4</div><div class="t-body"><h3>Week 4: Apply and iterate</h3><ul><li>Tailor the resume for each application.</li><li>Get feedback from two peers or mentors.</li><li>Practice explaining each project in 2 minutes.</li><li>Apply, network, and track outcomes in a sheet.</li></ul></div></div>
+      </div>
+
+      <div class="card">
+        <h3>Be ready to explain every project</h3>
+        <ul>
+          <li>Why did you choose this problem and this stack?</li>
+          <li>What was the hardest bug or design decision?</li>
+          <li>How did you measure that it works?</li>
+          <li>What would you change with more time?</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section class="section alt">
+    <div class="container">
+      <h2>Useful places to start</h2>
+      <div class="grid-3">
+        <a class="card link" href="https://pages.github.com/" target="_blank" rel="noopener noreferrer"><h4>GitHub Pages</h4><p>Official guide to hosting a site for free.</p></a>
+        <a class="card link" href="https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme" target="_blank" rel="noopener noreferrer"><h4>Profile README</h4><p>GitHub docs on creating your profile README.</p></a>
+        <a class="card link" href="https://huggingface.co/spaces" target="_blank" rel="noopener noreferrer"><h4>Hugging Face Spaces</h4><p>Host live AI demos for your portfolio.</p></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <!-- ✏️ EDIT HERE: footer text -->
+    <p>© Sowmya's Interview Hub · Learn · Prepare · Ace</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
